@@ -2,7 +2,6 @@
 
 **The fine print, made plain.** PlainPaper explains job offer letters, rent agreements and health insurance policies in plain language, in English or seven Indian languages, before you sign them.
 
-**Live demo:** TODO: add the Vercel link after deploying.
 **Static preview (GitHub Pages):** https://devkeerthi-code.github.io/plainpaper/
 
 > This is not legal or financial advice. PlainPaper helps you read; for big decisions, talk to a lawyer, CA or insurance adviser.
